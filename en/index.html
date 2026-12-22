@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lautaro Vargas Maronna, full stack developer</title>
+  <meta name="description" content="Full stack developer from Córdoba, Argentina. Projects: SIBIOQ, for clinical laboratories, and AVIZOR, for recording field work on farms.">
+  <link rel="canonical" href="https://givecab.github.io/en/">
+  <link rel="alternate" hreflang="es" href="https://givecab.github.io/">
+  <link rel="alternate" hreflang="en" href="https://givecab.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://givecab.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://givecab.github.io/en/">
+  <meta property="og:title" content="Lautaro Vargas Maronna, full stack developer">
+  <meta property="og:description" content="SIBIOQ, for clinical laboratories, and AVIZOR, for field work on farms.">
+  <meta property="og:image" content="https://givecab.github.io/img/vista-previa.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/img/icono.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&display=swap">
+  <link rel="stylesheet" href="/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <p>Full stack developer</p>
+    <nav class="navegacion" aria-label="Main">
+      <a href="#proyectos">Projects</a>
+      <a href="#sobre-mi">About</a>
+      <a href="https://github.com/givecab">GitHub</a>
+      <span class="idiomas"><a href="/" lang="es" hreflang="es" aria-label="Español">ES</a>/<a href="/en/" lang="en" aria-label="English" aria-current="page">EN</a></span>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="nombre">Lautaro<br>Vargas Maronna</h1>
+
+    <div class="proyectos" id="proyectos">
+      <article class="proyecto sibioq">
+        <div class="ilustracion">
+          <div class="protocolo" role="img" aria-label="Illustration of a SIBIOQ lab order with made-up data">
+            <img src="/img/sibioq.png" alt="" width="560" height="138">
+            <div class="protocolo-cabecera">
+              <span><strong>Sample lab order</strong><small>Fictional patient</small></span>
+              <span class="validado">Validated</span>
+            </div>
+            <div class="valores">
+              <span>Glucose</span><span>92 mg/dL</span>
+              <span>Total cholesterol</span><span>178 mg/dL</span>
+              <span>Creatinine</span><span>0.9 mg/dL</span>
+              <span>Hemoglobin</span><span>14.2 g/dL</span>
+            </div>
+          </div>
+        </div>
+        <div class="proyecto-texto">
+          <h2>SIBIOQ</h2>
+          <p class="resumen">A clinical laboratory in a single system, from patient intake to health insurance billing.</p>
+          <p class="detalle">Founder and sole developer. In production at LabSalud.</p>
+        </div>
+      </article>
+
+      <article class="proyecto avizor">
+        <div class="ilustracion">
+          <div class="telefono" role="img" aria-label="Illustration of the AVIZOR app with a made-up route across a field">
+            <svg aria-hidden="true" viewBox="0 0 212 310" preserveAspectRatio="xMidYMid slice">
+              <path fill="#c3cda6" d="M0 0h212v310H0z"/>
+              <path fill="#a9b885" d="M0 0h96L70 92 0 78zM0 262l212 24v24H0z"/>
+              <path fill="#d6cf9f" d="M112 0h100v66L92 94z"/>
+              <path fill="#7f9c5b" stroke="#fff" stroke-width="3" d="M22 100l164-18 10 180-166-18z"/>
+              <path fill="none" stroke="#ffd34d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M44 226l14-98 30-6 4 100 30 4 2-110 32-4 8 94"/>
+              <circle cx="58" cy="128" r="7" fill="#fff"/><circle cx="122" cy="226" r="7" fill="#fff"/>
+              <circle cx="164" cy="206" r="10" fill="#204983" stroke="#fff" stroke-width="3"/>
+            </svg>
+            <div class="telefono-pie"><strong>Scouting</strong><span>Sample field</span><span>Saved offline</span></div>
+          </div>
+        </div>
+        <div class="proyecto-texto">
+          <h2>AVIZOR</h2>
+          <p class="resumen">Crop scouting, planting and harvest recorded in the field, with GPS routes and photos, even with no signal.</p>
+          <p class="detalle">Technical lead on a team of two developers. App in use at ISA Agronomía; web panel in development.</p>
+        </div>
+      </article>
+    </div>
+
+    <section class="arquitectura">
+      <h2>How they are built</h2>
+      <div class="diagramas">
+        <div class="diagrama">
+          <h3>SIBIOQ</h3>
+          <p>Each laboratory has its own database. Permissions and audit logs are part of the system.</p>
+          <ul class="capas capas-azul">
+            <li class="capa">
+              <div class="pieza"><strong>Laboratory app</strong>React, TypeScript</div>
+              <div class="pieza"><strong>Management panel</strong>React, TypeScript</div>
+            </li>
+            <li class="capa centro"><div class="pieza"><strong>REST API</strong>Django, DRF, JWT</div></li>
+            <li class="capa"><div class="pieza"><strong>One database per laboratory</strong>MySQL</div></li>
+          </ul>
+        </div>
+        <div class="diagrama">
+          <h3>AVIZOR</h3>
+          <p>The app stores everything on the phone and sends the report once the connection is back.</p>
+          <ul class="capas capas-verde">
+            <li class="capa">
+              <div class="pieza"><strong>Offline mobile app</strong>React Native, SQLite</div>
+              <div class="pieza"><strong>Web panel with maps</strong>React, Leaflet</div>
+            </li>
+            <li class="capa centro">
+              <div class="pieza"><strong>Report delivery</strong>Cloudflare Workers</div>
+              <div class="pieza"><strong>API</strong>NestJS, GraphQL</div>
+            </li>
+            <li class="capa">
+              <div class="pieza"><strong>Report email</strong>Gmail API</div>
+              <div class="pieza"><strong>Geographic data</strong>PostgreSQL, PostGIS</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sobre-mi" id="sobre-mi" aria-label="About">
+      <p class="presentacion">I live in Córdoba, Argentina, and I am a third-year Information Systems Engineering student at UTN. I work on the whole product: database, API, web and mobile app.</p>
+      <div class="otros">
+        <h2>Also by me</h2>
+        <p><a href="https://github.com/givecab/reqprompt">ReqPrompt</a><br>Requirements gathering through guided interviews. Python and SQLite.</p>
+        <p><a href="https://github.com/givecab/backup-data">Backup Data</a><br>Backups filtered by file type. Python.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie"><a href="https://github.com/givecab">github.com/givecab</a></footer>
+</body>
+</html>
