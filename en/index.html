@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lautaro Vargas Maronna, full stack developer</title>
-  <meta name="description" content="Full stack developer from Córdoba, Argentina. Projects: SIBIOQ, for clinical laboratories, and AVIZOR, for recording field work on farms.">
+  <meta name="description" content="Full stack developer from Córdoba, Argentina. Projects: SIBIOQ, for clinical laboratories; AVIZOR, for recording field work on farms; and OdontoAgenda, for dental appointments.">
   <link rel="canonical" href="https://givecab.github.io/en/">
   <link rel="alternate" hreflang="es" href="https://givecab.github.io/">
   <link rel="alternate" hreflang="en" href="https://givecab.github.io/en/">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://givecab.github.io/en/">
   <meta property="og:title" content="Lautaro Vargas Maronna, full stack developer">
-  <meta property="og:description" content="SIBIOQ, for clinical laboratories, and AVIZOR, for field work on farms.">
+  <meta property="og:description" content="SIBIOQ, for clinical laboratories; AVIZOR, for field work on farms; and OdontoAgenda, for dental appointments.">
   <meta property="og:image" content="https://givecab.github.io/img/vista-previa.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/img/icono.svg" type="image/svg+xml">
@@ -27,7 +27,7 @@
     <nav class="navegacion" aria-label="Main">
       <a href="#proyectos">Projects</a>
       <a href="#sobre-mi">About</a>
-      <a href="https://github.com/givecab">GitHub</a>
+      <a href="#contacto">Contact</a>
       <span class="idiomas"><a href="/" lang="es" hreflang="es" aria-label="Español">ES</a>/<a href="/en/" lang="en" aria-label="English" aria-current="page">EN</a></span>
     </nav>
   </header>
@@ -80,6 +80,28 @@
           <p class="detalle">Technical lead on a team of two developers. App in use at ISA Agronomía; web panel in development.</p>
         </div>
       </article>
+
+      <article class="proyecto odontoagenda">
+        <div class="ilustracion">
+          <div class="agenda" role="img" aria-label="Illustration of a day in OdontoAgenda with made-up appointments">
+            <div class="agenda-cabecera">
+              <img src="/img/odontoagenda.svg" alt="" width="44" height="44">
+              <span><strong>Tuesday</strong><small>Sample appointments</small></span>
+            </div>
+            <div class="turnos">
+              <span>9:00</span><span class="turno"><strong>Patient A</strong>Cleaning</span>
+              <span>9:30</span><span class="turno"><strong>Patient B</strong>Filling</span>
+              <span>10:30</span><span class="turno libre">+ Available</span>
+              <span>11:00</span><span class="turno"><strong>Patient C</strong>Check-up</span>
+            </div>
+          </div>
+        </div>
+        <div class="proyecto-texto">
+          <h2>OdontoAgenda</h2>
+          <p class="resumen">Appointments for a dental practice, shared by the dentist and the front desk, with WhatsApp reminders.</p>
+          <p class="detalle">Sole developer. In production, for private use.</p>
+        </div>
+      </article>
     </div>
 
     <section class="arquitectura">
@@ -115,6 +137,15 @@
             </li>
           </ul>
         </div>
+        <div class="diagrama">
+          <h3>OdontoAgenda</h3>
+          <p>Every change to an appointment is kept in a history that cannot be altered.</p>
+          <ul class="capas capas-petroleo">
+            <li class="capa"><div class="pieza"><strong>Web calendar</strong>React, TypeScript</div></li>
+            <li class="capa centro"><div class="pieza"><strong>REST API</strong>Django, DRF</div></li>
+            <li class="capa"><div class="pieza"><strong>Appointments and audit log</strong>SQLite</div></li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -128,6 +159,10 @@
     </section>
   </main>
 
-  <footer class="pie"><a href="https://github.com/givecab">github.com/givecab</a></footer>
+  <footer class="pie" id="contacto">
+    <h2>Get in touch</h2>
+    <a href="mailto:lautarovargasmaronna@gmail.com">lautarovargasmaronna@gmail.com</a>
+    <a href="https://github.com/givecab">github.com/givecab</a>
+  </footer>
 </body>
 </html>

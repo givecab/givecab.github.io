@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <clipPath id="muela"><path d="M32 13.5C26.5 9 18.5 5.5 12.8 9.5C6.5 14 6 22.5 8.2 30.5C9.8 36 11.6 39.5 12.7 46C13.8 53 15.5 60 20.5 60C25.5 60 25.2 51 26.8 46C28 42 29.6 40.2 32 40.2C34.4 40.2 36 42 37.2 46C38.8 51 38.5 60 43.5 60C48.5 60 50.2 53 51.3 46C52.4 39.5 54.2 36 55.8 30.5C58 22.5 57.5 14 51.2 9.5C45.5 5.5 37.5 9 32 13.5Z"/></clipPath>
+  <g transform="translate(32 32) scale(0.98) translate(-32 -34)">
+    <g clip-path="url(#muela)">
+      <rect x="0" y="0" width="64" height="64" fill="#ffffff"/>
+      <rect x="0" y="18.9" width="64" height="2.2" fill="#9dbcc4"/>
+      <rect x="0" y="26.9" width="64" height="2.2" fill="#9dbcc4"/>
+      <rect x="0" y="34.9" width="64" height="2.2" fill="#9dbcc4"/>
+      <rect x="0" y="42.9" width="64" height="2.2" fill="#9dbcc4"/>
+      <rect x="0" y="50.9" width="64" height="2.2" fill="#9dbcc4"/>
+      <rect x="17.2" y="0" width="2.6" height="64" fill="#b4443a"/>
+    </g>
+    <path d="M32 13.5C26.5 9 18.5 5.5 12.8 9.5C6.5 14 6 22.5 8.2 30.5C9.8 36 11.6 39.5 12.7 46C13.8 53 15.5 60 20.5 60C25.5 60 25.2 51 26.8 46C28 42 29.6 40.2 32 40.2C34.4 40.2 36 42 37.2 46C38.8 51 38.5 60 43.5 60C48.5 60 50.2 53 51.3 46C52.4 39.5 54.2 36 55.8 30.5C58 22.5 57.5 14 51.2 9.5C45.5 5.5 37.5 9 32 13.5Z" fill="none" stroke="#1d4e5f" stroke-width="3.2" stroke-linejoin="round"/>
+  </g>
+</svg>
