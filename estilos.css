@@ -7,6 +7,10 @@
   --verde: #2f5c29;
   --verde-claro: #e8f0e5;
   --verde-medio: #d0e1ca;
+  --petroleo: #1d4e5f;
+  --petroleo-claro: #e3eef0;
+  --petroleo-medio: #c8dfe4;
+  --papel: #f5f2ea;
   --margen: clamp(20px, 4vw, 56px);
 }
 
@@ -63,6 +67,16 @@ a:focus-visible { outline: 3px solid var(--azul); outline-offset: 4px; border-ra
 }
 .sibioq { background: var(--azul); }
 .avizor { background: var(--verde); }
+.odontoagenda {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 36px calc(var(--margen) * 2);
+  background: var(--papel);
+  color: var(--petroleo);
+}
+.odontoagenda .detalle { color: #48565d; }
 .ilustracion { display: flex; align-items: center; justify-content: center; min-height: 440px; }
 .proyecto-texto { display: flex; flex-direction: column; gap: 14px; }
 .proyecto h2 {
@@ -117,6 +131,29 @@ a:focus-visible { outline: 3px solid var(--azul); outline-offset: 4px; border-ra
 .telefono-pie strong { font-size: 17px; font-weight: 600; }
 .telefono-pie span:last-child { color: #55604c; }
 
+.agenda {
+  width: 100%;
+  max-width: 420px;
+  padding: 24px 28px 28px;
+  border-radius: 10px;
+  background: #fff;
+  color: #1c272c;
+  font-size: 16px;
+}
+.agenda-cabecera { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.agenda-cabecera strong { display: block; font-size: 20px; line-height: 1.2; }
+.agenda-cabecera small { color: #48565d; font-size: inherit; }
+.turnos {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 10px 14px;
+  font-variant-numeric: tabular-nums;
+}
+.turnos > span { padding-top: 9px; }
+.turno { padding: 9px 14px; border-radius: 6px; background: var(--petroleo-claro); }
+.turno strong { display: block; font-weight: 600; }
+.libre { border: 1px dashed #7d776a; background: none; color: var(--petroleo); }
+
 /* Arquitectura */
 .arquitectura { padding: clamp(56px, 7vw, 96px) var(--margen) 0; }
 .arquitectura > h2 {
@@ -126,7 +163,7 @@ a:focus-visible { outline: 3px solid var(--azul); outline-offset: 4px; border-ra
   line-height: 1.08;
   letter-spacing: -.02em;
 }
-.diagramas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
+.diagramas { display: grid; grid-template-columns: 1.2fr 1.2fr .8fr; gap: 48px; }
 .diagrama { display: flex; flex-direction: column; }
 .diagrama h3 { margin-bottom: 6px; font-size: 22px; font-weight: 700; }
 .diagrama > p { margin-bottom: 24px; max-width: 52ch; }
@@ -162,6 +199,10 @@ a:focus-visible { outline: 3px solid var(--azul); outline-offset: 4px; border-ra
 .capas-verde .pieza { background: var(--verde-claro); }
 .capas-verde .centro .pieza { background: var(--verde-medio); }
 
+.capas-petroleo { color: var(--petroleo); }
+.capas-petroleo .pieza { background: var(--petroleo-claro); }
+.capas-petroleo .centro .pieza { background: var(--petroleo-medio); }
+
 /* Sobre mí */
 .sobre-mi {
   display: grid;
@@ -179,16 +220,33 @@ a:focus-visible { outline: 3px solid var(--azul); outline-offset: 4px; border-ra
 .otros h2 { font-size: 22px; font-weight: 700; }
 .otros a { font-weight: 600; }
 
-.pie { padding: 36px var(--margen); background: var(--tinta); color: #fff; font-size: 22px; font-weight: 600; }
+.pie {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: clamp(40px, 5vw, 64px) var(--margen);
+  background: var(--tinta);
+  color: #fff;
+  font-size: clamp(18px, 2vw, 22px);
+  font-weight: 600;
+}
+.pie h2 { margin: 0 0 8px; font-size: clamp(30px, 3.6vw, 46px); line-height: 1.08; letter-spacing: -.02em; }
+.pie a { max-width: 100%; padding: 6px 0; overflow-wrap: anywhere; }
 .pie a:hover { color: var(--azul-medio); }
 .pie a:focus-visible { outline-color: #fff; }
 
+@media (max-width: 1100px) {
+  .diagramas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 860px) {
-  .proyectos, .diagramas, .sobre-mi { grid-template-columns: minmax(0, 1fr); }
+  .proyectos, .odontoagenda, .diagramas, .sobre-mi { grid-template-columns: minmax(0, 1fr); }
   .ilustracion { min-height: 0; padding: 8px 0; }
   .capas { margin-top: 0; }
-  .navegacion { gap: 4px 14px; font-size: 16px; }
+  .navegacion { gap: 4px 12px; font-size: 16px; }
   .idiomas { gap: 0; }
+  .idiomas a { padding: 10px 4px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
